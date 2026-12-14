@@ -1,6 +1,1 @@
-# Закрывающий тег
-
-Адаптивная страница проекта пятого спринта Яндекс Практикума. В ней восемь карточек, анимация отметок «Нравится» и диалог сохранения.
-
-- [Репозиторий проекта](https://github.com/AKArtes/zakrivayuschiy-teg-ad)
-- [Опубликованная страница](https://akartes.github.io/zakrivayuschiy-teg-ad/)
+[Репозиторий проекта](https://github.com/AKArtes/zakrivayuschiy-teg-ad)
